@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<style>
+@media(prefers-reduced-motion:no-preference){
+.eyes{transform-origin:90px 78px;animation:blink 5s infinite}
+.tool{animation:lift 3.6s ease-in-out infinite}
+}
+@keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.08)}}
+@keyframes lift{50%{transform:translateY(-7px)}}
+</style>
+<circle cx="100" cy="100" r="97" fill="#d7ed9f"/>
+<circle cx="100" cy="100" r="84" fill="#eff5d5"/>
+<path d="M21 157Q30 121 84 119Q147 119 171 166Q96 232 21 157" fill="#215749"/>
+<path d="M68 104V129Q87 156 105 129V104" fill="#ac6038"/>
+<path d="M65 119L87 139L71 151L53 125M107 119L87 139L103 151L119 125" fill="#fffefa"/>
+<path d="M87 140V191" stroke="#ffffff" opacity=".3" stroke-width="3"/>
+<g fill="#ce8354"><circle cx="49" cy="82" r="11"/><circle cx="126" cy="82" r="11"/></g>
+<rect x="50" y="32" width="76" height="91" rx="36" fill="#df9460"/>
+<path fill="#202d2a" d="M49 82Q32 50 49 39Q48 21 77 21Q102 6 121 28Q141 38 126 83L117 58L113 47Q92 61 62 54Z"/>
+<path d="M63 70Q71 65 79 69M97 69Q105 65 113 70" stroke="#372920" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g class="eyes" fill="#202d2a"><circle cx="72" cy="78" r="4"/><circle cx="104" cy="78" r="4"/></g>
+<path d="M89 80L85 90H91" fill="none" stroke="#b16339" stroke-width="3"/>
+<path d="M51 82Q63 101 76 96Q88 91 100 96Q116 100 125 82Q122 124 88 124Q54 124 51 82" fill="#413329"/>
+<path d="M76 101Q88 105 100 101Q89 116 76 101" fill="white"/>
+<g class="tool" stroke-linecap="round" stroke-linejoin="round"><rect x="116" y="102" width="76" height="60" rx="10" fill="#fffefa"/><path d="M127 149V116M127 149H182M133 138L147 125L158 131L178 112" fill="none" stroke="#28705a" stroke-width="5"/><circle cx="178" cy="112" r="5" fill="#e48d55"/></g>
+</svg>
